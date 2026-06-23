@@ -1,0 +1,23 @@
+# Compiled binary / executable
+osproject
+osproject.exe
+*.out
+*.o
+
+# Object files
+*.obj
+
+# Debug files
+*.dSYM/
+*.su
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
